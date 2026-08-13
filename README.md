@@ -1,3 +1,5 @@
+
+
 # Trained-Rank-Pruning
 Paper has been accepted by IJCAI2020.
 PyTorch code demo for ["Trained Rank Pruning for Efficient Deep Neural Networks"](https://arxiv.org/abs/2004.14566v1)<br>
@@ -44,12 +46,12 @@ python cifar-TRP.py -a resnet --depth 20 --epochs 164 --schedule 81 122 --gamma 
 ```
 Decompose the trained model without retraining:
 ```
-python cifar-nuclear-regularization.py.py -a resnet --depth 20 --resume checkpoints/cifar10/resnet-20/model_best.pth.tar --evaluate --type NC
+python cifar-nuclear-regularization.py -a resnet --depth 20 --resume checkpoints/cifar10/resnet-20/model_best.pth.tar --evaluate --type NC
 
 ```
 Decompose the trained model with retraining:
 ```
-python cifar-nuclear-regularization.py.py -a resnet --depth 20 --resume checkpoints/cifar10/resnet-20/model_best.pth.tar --evaluate --type NC --retrain
+python cifar-nuclear-regularization.py -a resnet --depth 20 --resume checkpoints/cifar10/resnet-20/model_best.pth.tar --evaluate --type NC --retrain
 
 ```
 
